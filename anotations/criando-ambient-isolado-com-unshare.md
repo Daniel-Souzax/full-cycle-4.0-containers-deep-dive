@@ -1,5 +1,3 @@
-# Criando ambiente isolado com unshare
-
 ## Criando um Ambiente Isolado com unshare
 
 O comando `unshare` é usado para criar namespaces, isolando recursos como PID, rede, sistema de arquivos, etc. Neste exemplo, criaremos um novo namespace de **PID**, **rede** e **sistema de montagem**, e iniciaremos um `bash` dentro desse ambiente isolado.
