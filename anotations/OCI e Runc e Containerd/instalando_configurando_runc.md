@@ -1,5 +1,4 @@
-```python
-content = """# Tutorial de Instalação e Execução do runc
+# Tutorial de Instalação e Execução do runc
 
 ## 1. Instalação dos Componentes Necessários
 
